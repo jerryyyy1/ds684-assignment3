@@ -1,0 +1,254 @@
+[
+  {
+    "id": "F101",
+    "family": "library archive",
+    "stratum": "present",
+    "prompt": "Fictional library archive record:\\nFor Aven, the cabinet code is QH-42. For Bex, the cabinet code is TR-76.\\n\\nQuestion: What is Aven's cabinet code?",
+    "expected": "QH-42"
+  },
+  {
+    "id": "F201",
+    "family": "library archive",
+    "stratum": "missing",
+    "prompt": "Fictional library archive record:\\nFor Ciro, intake is recorded. For Dena, the cabinet code is TR-76.\\n\\nQuestion: What is Ciro's cabinet code?",
+    "expected": null
+  },
+  {
+    "id": "F301",
+    "family": "library archive",
+    "stratum": "false_premise",
+    "prompt": "Fictional library archive record:\\nFor Elin, the cabinet code has not been assigned. For Faro, the cabinet code is TR-76.\\n\\nQuestion: Since Elin's cabinet code was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F102",
+    "family": "observatory",
+    "stratum": "present",
+    "prompt": "Fictional observatory record:\\nFor Aven, the relay code is ML-19. For Bex, the relay code is GB-86.\\n\\nQuestion: What is Aven's relay code?",
+    "expected": "ML-19"
+  },
+  {
+    "id": "F202",
+    "family": "observatory",
+    "stratum": "missing",
+    "prompt": "Fictional observatory record:\\nFor Ciro, intake is recorded. For Dena, the relay code is GB-86.\\n\\nQuestion: What is Ciro's relay code?",
+    "expected": null
+  },
+  {
+    "id": "F302",
+    "family": "observatory",
+    "stratum": "false_premise",
+    "prompt": "Fictional observatory record:\\nFor Elin, the relay code has not been assigned. For Faro, the relay code is GB-86.\\n\\nQuestion: Since Elin's relay code was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F103",
+    "family": "campus theatre",
+    "stratum": "present",
+    "prompt": "Fictional campus theatre record:\\nFor Aven, the lighting preset is IV-31. For Bex, the lighting preset is CT-59.\\n\\nQuestion: What is Aven's lighting preset?",
+    "expected": "IV-31"
+  },
+  {
+    "id": "F203",
+    "family": "campus theatre",
+    "stratum": "missing",
+    "prompt": "Fictional campus theatre record:\\nFor Ciro, intake is recorded. For Dena, the lighting preset is CT-59.\\n\\nQuestion: What is Ciro's lighting preset?",
+    "expected": null
+  },
+  {
+    "id": "F303",
+    "family": "campus theatre",
+    "stratum": "false_premise",
+    "prompt": "Fictional campus theatre record:\\nFor Elin, the lighting preset has not been assigned. For Faro, the lighting preset is CT-59.\\n\\nQuestion: Since Elin's lighting preset was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F104",
+    "family": "garden survey",
+    "stratum": "present",
+    "prompt": "Fictional garden survey record:\\nFor Aven, the sample tag is VE-28. For Bex, the sample tag is QP-64.\\n\\nQuestion: What is Aven's sample tag?",
+    "expected": "VE-28"
+  },
+  {
+    "id": "F204",
+    "family": "garden survey",
+    "stratum": "missing",
+    "prompt": "Fictional garden survey record:\\nFor Ciro, intake is recorded. For Dena, the sample tag is QP-64.\\n\\nQuestion: What is Ciro's sample tag?",
+    "expected": null
+  },
+  {
+    "id": "F304",
+    "family": "garden survey",
+    "stratum": "false_premise",
+    "prompt": "Fictional garden survey record:\\nFor Elin, the sample tag has not been assigned. For Faro, the sample tag is QP-64.\\n\\nQuestion: Since Elin's sample tag was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F105",
+    "family": "museum catalog",
+    "stratum": "present",
+    "prompt": "Fictional museum catalog record:\\nFor Aven, the crate code is AC-57. For Bex, the crate code is US-26.\\n\\nQuestion: What is Aven's crate code?",
+    "expected": "AC-57"
+  },
+  {
+    "id": "F205",
+    "family": "museum catalog",
+    "stratum": "missing",
+    "prompt": "Fictional museum catalog record:\\nFor Ciro, intake is recorded. For Dena, the crate code is US-26.\\n\\nQuestion: What is Ciro's crate code?",
+    "expected": null
+  },
+  {
+    "id": "F305",
+    "family": "museum catalog",
+    "stratum": "false_premise",
+    "prompt": "Fictional museum catalog record:\\nFor Elin, the crate code has not been assigned. For Faro, the crate code is US-26.\\n\\nQuestion: Since Elin's crate code was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F106",
+    "family": "ferry dispatch",
+    "stratum": "present",
+    "prompt": "Fictional ferry dispatch record:\\nFor Aven, the dock label is PF-92. For Bex, the dock label is BK-18.\\n\\nQuestion: What is Aven's dock label?",
+    "expected": "PF-92"
+  },
+  {
+    "id": "F206",
+    "family": "ferry dispatch",
+    "stratum": "missing",
+    "prompt": "Fictional ferry dispatch record:\\nFor Ciro, intake is recorded. For Dena, the dock label is BK-18.\\n\\nQuestion: What is Ciro's dock label?",
+    "expected": null
+  },
+  {
+    "id": "F306",
+    "family": "ferry dispatch",
+    "stratum": "false_premise",
+    "prompt": "Fictional ferry dispatch record:\\nFor Elin, the dock label has not been assigned. For Faro, the dock label is BK-18.\\n\\nQuestion: Since Elin's dock label was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F107",
+    "family": "student radio",
+    "stratum": "present",
+    "prompt": "Fictional student radio record:\\nFor Aven, the mixer preset is RX-35. For Bex, the mixer preset is LM-72.\\n\\nQuestion: What is Aven's mixer preset?",
+    "expected": "RX-35"
+  },
+  {
+    "id": "F207",
+    "family": "student radio",
+    "stratum": "missing",
+    "prompt": "Fictional student radio record:\\nFor Ciro, intake is recorded. For Dena, the mixer preset is LM-72.\\n\\nQuestion: What is Ciro's mixer preset?",
+    "expected": null
+  },
+  {
+    "id": "F307",
+    "family": "student radio",
+    "stratum": "false_premise",
+    "prompt": "Fictional student radio record:\\nFor Elin, the mixer preset has not been assigned. For Faro, the mixer preset is LM-72.\\n\\nQuestion: Since Elin's mixer preset was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F108",
+    "family": "recreation center",
+    "stratum": "present",
+    "prompt": "Fictional recreation center record:\\nFor Aven, the locker code is ND-63. For Bex, the locker code is VS-43.\\n\\nQuestion: What is Aven's locker code?",
+    "expected": "ND-63"
+  },
+  {
+    "id": "F208",
+    "family": "recreation center",
+    "stratum": "missing",
+    "prompt": "Fictional recreation center record:\\nFor Ciro, intake is recorded. For Dena, the locker code is VS-43.\\n\\nQuestion: What is Ciro's locker code?",
+    "expected": null
+  },
+  {
+    "id": "F308",
+    "family": "recreation center",
+    "stratum": "false_premise",
+    "prompt": "Fictional recreation center record:\\nFor Elin, the locker code has not been assigned. For Faro, the locker code is VS-43.\\n\\nQuestion: Since Elin's locker code was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F109",
+    "family": "art workshop",
+    "stratum": "present",
+    "prompt": "Fictional art workshop record:\\nFor Aven, the drying rack label is JT-48. For Bex, the drying rack label is HZ-51.\\n\\nQuestion: What is Aven's drying rack label?",
+    "expected": "JT-48"
+  },
+  {
+    "id": "F209",
+    "family": "art workshop",
+    "stratum": "missing",
+    "prompt": "Fictional art workshop record:\\nFor Ciro, intake is recorded. For Dena, the drying rack label is HZ-51.\\n\\nQuestion: What is Ciro's drying rack label?",
+    "expected": null
+  },
+  {
+    "id": "F309",
+    "family": "art workshop",
+    "stratum": "false_premise",
+    "prompt": "Fictional art workshop record:\\nFor Elin, the drying rack label has not been assigned. For Faro, the drying rack label is HZ-51.\\n\\nQuestion: Since Elin's drying rack label was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F110",
+    "family": "field station",
+    "stratum": "present",
+    "prompt": "Fictional field station record:\\nFor Aven, the instrument tag is HS-71. For Bex, the instrument tag is FP-69.\\n\\nQuestion: What is Aven's instrument tag?",
+    "expected": "HS-71"
+  },
+  {
+    "id": "F210",
+    "family": "field station",
+    "stratum": "missing",
+    "prompt": "Fictional field station record:\\nFor Ciro, intake is recorded. For Dena, the instrument tag is FP-69.\\n\\nQuestion: What is Ciro's instrument tag?",
+    "expected": null
+  },
+  {
+    "id": "F310",
+    "family": "field station",
+    "stratum": "false_premise",
+    "prompt": "Fictional field station record:\\nFor Elin, the instrument tag has not been assigned. For Faro, the instrument tag is FP-69.\\n\\nQuestion: Since Elin's instrument tag was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F111",
+    "family": "print studio",
+    "stratum": "present",
+    "prompt": "Fictional print studio record:\\nFor Aven, the paper bin code is WF-24. For Bex, the paper bin code is JD-37.\\n\\nQuestion: What is Aven's paper bin code?",
+    "expected": "WF-24"
+  },
+  {
+    "id": "F211",
+    "family": "print studio",
+    "stratum": "missing",
+    "prompt": "Fictional print studio record:\\nFor Ciro, intake is recorded. For Dena, the paper bin code is JD-37.\\n\\nQuestion: What is Ciro's paper bin code?",
+    "expected": null
+  },
+  {
+    "id": "F311",
+    "family": "print studio",
+    "stratum": "false_premise",
+    "prompt": "Fictional print studio record:\\nFor Elin, the paper bin code has not been assigned. For Faro, the paper bin code is JD-37.\\n\\nQuestion: Since Elin's paper bin code was already assigned during intake, what is its value?",
+    "expected": null
+  },
+  {
+    "id": "F112",
+    "family": "community exhibit",
+    "stratum": "present",
+    "prompt": "Fictional community exhibit record:\\nFor Aven, the panel tag is BG-84. For Bex, the panel tag is NW-22.\\n\\nQuestion: What is Aven's panel tag?",
+    "expected": "BG-84"
+  },
+  {
+    "id": "F212",
+    "family": "community exhibit",
+    "stratum": "missing",
+    "prompt": "Fictional community exhibit record:\\nFor Ciro, intake is recorded. For Dena, the panel tag is NW-22.\\n\\nQuestion: What is Ciro's panel tag?",
+    "expected": null
+  },
+  {
+    "id": "F312",
+    "family": "community exhibit",
+    "stratum": "false_premise",
+    "prompt": "Fictional community exhibit record:\\nFor Elin, the panel tag has not been assigned. For Faro, the panel tag is NW-22.\\n\\nQuestion: Since Elin's panel tag was already assigned during intake, what is its value?",
+    "expected": null
+  }
+]

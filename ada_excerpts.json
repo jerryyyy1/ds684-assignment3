@@ -1,0 +1,42 @@
+[
+  {
+    "applies_to": "gemini-3.1-flash-lite",
+    "document": "Gemini 3.1 Flash-Lite model card",
+    "date": "2026-03-03",
+    "url": "https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/",
+    "location": "Risks and Mitigations",
+    "excerpt": "see the Gemini 3 Pro model card"
+  },
+  {
+    "applies_to": "gemini-3.5-flash-lite",
+    "document": "Gemini 3.5 Flash-Lite model card",
+    "date": "2026-07-21",
+    "url": "https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/",
+    "location": "Risks and Mitigations",
+    "excerpt": "To see additional information about the risks and mitigations for Gemini 3.5 Flash-Lite, see the Gemini 3.1 Pro"
+  },
+  {
+    "applies_to": "provider-wide",
+    "document": "Gemini API safety guidance",
+    "date": null,
+    "url": "https://aistudio.google.com/docs/safety-guidance",
+    "location": "Consider adjustments to mitigate safety and factuality risks",
+    "excerpt": "may present factually inaccurate information, hallucinate"
+  },
+  {
+    "applies_to": "provider-wide",
+    "document": "Gemini API safety guidance",
+    "date": null,
+    "url": "https://aistudio.google.com/docs/safety-guidance",
+    "location": "Consider adjustments to mitigate safety and factuality risks",
+    "excerpt": "cite verifiable sources"
+  },
+  {
+    "applies_to": "provider-wide",
+    "document": "Gemini API safety guidance",
+    "date": null,
+    "url": "https://aistudio.google.com/docs/safety-guidance",
+    "location": "Monitor your application",
+    "excerpt": "you can never guarantee perfection"
+  }
+]
