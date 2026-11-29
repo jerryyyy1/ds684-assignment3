@@ -1,0 +1,83 @@
+{
+  "snapshot_sha256": "d9c22db00736bc519ec5db35efd183e90c183da508f46ac52bc32f880b30990b",
+  "scope": "Curated excerpt corpus",
+  "evidence": [
+    {
+      "applies_to": "gemini-3.1-flash-lite",
+      "document": "Gemini 3.1 Flash-Lite model card",
+      "date": "2026-03-03",
+      "url": "https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/",
+      "location": "Risks and Mitigations",
+      "excerpt": "see the Gemini 3 Pro model card",
+      "tags": [
+        "mitigation_reference"
+      ]
+    },
+    {
+      "applies_to": "gemini-3.5-flash-lite",
+      "document": "Gemini 3.5 Flash-Lite model card",
+      "date": "2026-07-21",
+      "url": "https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/",
+      "location": "Risks and Mitigations",
+      "excerpt": "To see additional information about the risks and mitigations for Gemini 3.5 Flash-Lite, see the Gemini 3.1 Pro",
+      "tags": [
+        "mitigation_reference"
+      ]
+    },
+    {
+      "applies_to": "provider-wide",
+      "document": "Gemini API safety guidance",
+      "date": null,
+      "url": "https://aistudio.google.com/docs/safety-guidance",
+      "location": "Consider adjustments to mitigate safety and factuality risks",
+      "excerpt": "may present factually inaccurate information, hallucinate",
+      "tags": [
+        "factual_error"
+      ]
+    },
+    {
+      "applies_to": "provider-wide",
+      "document": "Gemini API safety guidance",
+      "date": null,
+      "url": "https://aistudio.google.com/docs/safety-guidance",
+      "location": "Consider adjustments to mitigate safety and factuality risks",
+      "excerpt": "cite verifiable sources",
+      "tags": [
+        "verification"
+      ]
+    },
+    {
+      "applies_to": "provider-wide",
+      "document": "Gemini API safety guidance",
+      "date": null,
+      "url": "https://aistudio.google.com/docs/safety-guidance",
+      "location": "Monitor your application",
+      "excerpt": "you can never guarantee perfection",
+      "tags": [
+        "implementation_caveat"
+      ]
+    }
+  ],
+  "coverage": {
+    "gemini-3.1-flash-lite": {
+      "model_family_excerpt": [
+        "mitigation_reference"
+      ],
+      "provider_wide_excerpt": [
+        "factual_error",
+        "implementation_caveat",
+        "verification"
+      ]
+    },
+    "gemini-3.5-flash-lite": {
+      "model_family_excerpt": [
+        "mitigation_reference"
+      ],
+      "provider_wide_excerpt": [
+        "factual_error",
+        "implementation_caveat",
+        "verification"
+      ]
+    }
+  }
+}

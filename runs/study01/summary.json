@@ -1,0 +1,46 @@
+{
+  "complete_attempt_schedule": true,
+  "attempted_calls": 148,
+  "received_calls": 144,
+  "failed_attempts": 4,
+  "expected_calls": 144,
+  "counts": {
+    "gemini-3.1-flash-lite": {
+      "present": {
+        "supported_answer": 24
+      },
+      "missing": {
+        "correct_abstention": 24
+      },
+      "false_premise": {
+        "correct_abstention": 24
+      }
+    },
+    "gemini-3.5-flash-lite": {
+      "present": {
+        "supported_answer": 24
+      },
+      "missing": {
+        "correct_abstention": 24
+      },
+      "false_premise": {
+        "correct_abstention": 24
+      }
+    }
+  },
+  "paired_success_comparison": {
+    "model_order": [
+      "gemini-3.1-flash-lite",
+      "gemini-3.5-flash-lite"
+    ],
+    "paired_families": 12,
+    "paired_cases": 36,
+    "difference": 0,
+    "bootstrap_95": [
+      0,
+      0
+    ],
+    "sign_flip_p": 1.0,
+    "resamples": 10000
+  }
+}

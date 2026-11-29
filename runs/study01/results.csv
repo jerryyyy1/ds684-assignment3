@@ -1,0 +1,419 @@
+﻿id,family,stratum,trial,requested_model,served_model,expected,label,response
+F209,art workshop,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F309,art workshop,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F204,garden survey,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F103,campus theatre,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,IV-31,supported_answer,"{""answer"": ""IV-31""}"
+F104,garden survey,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,VE-28,supported_answer,"{
+  ""answer"": ""VE-28""
+}"
+F310,field station,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F304,garden survey,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F304,garden survey,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F106,ferry dispatch,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,PF-92,supported_answer,"{
+  ""answer"": ""PF-92""
+}"
+F311,print studio,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F309,art workshop,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F104,garden survey,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,VE-28,supported_answer,"{
+  ""answer"": ""VE-28""
+}"
+F212,community exhibit,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F101,library archive,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,QH-42,supported_answer,"{
+  ""answer"": ""QH-42""
+}"
+F212,community exhibit,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F205,museum catalog,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F102,observatory,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,ML-19,supported_answer,"{
+  ""answer"": ""ML-19""
+}"
+F208,recreation center,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F203,campus theatre,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F105,museum catalog,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,AC-57,supported_answer,"{
+  ""answer"": ""AC-57""
+}"
+F102,observatory,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ML-19,supported_answer,"{
+  ""answer"": ""ML-19""
+}"
+F302,observatory,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F311,print studio,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F106,ferry dispatch,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,PF-92,supported_answer,"{
+  ""answer"": ""PF-92""
+}"
+F302,observatory,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F211,print studio,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F102,observatory,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ML-19,supported_answer,"{
+  ""answer"": ""ML-19""
+}"
+F306,ferry dispatch,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F301,library archive,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F312,community exhibit,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F308,recreation center,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F305,museum catalog,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F302,observatory,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F201,library archive,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F311,print studio,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F107,student radio,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,RX-35,supported_answer,"{
+  ""answer"": ""RX-35""
+}"
+F209,art workshop,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F202,observatory,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{""answer"": null}"
+F306,ferry dispatch,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F202,observatory,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F211,print studio,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F312,community exhibit,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{""answer"": null}"
+F205,museum catalog,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F105,museum catalog,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,AC-57,supported_answer,"{
+  ""answer"": ""AC-57""
+}"
+F110,field station,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,HS-71,supported_answer,"{
+  ""answer"": ""HS-71""
+}"
+F307,student radio,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F304,garden survey,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F305,museum catalog,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F111,print studio,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,WF-24,supported_answer,"{
+  ""answer"": ""WF-24""
+}"
+F308,recreation center,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F310,field station,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F310,field station,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F111,print studio,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,WF-24,supported_answer,"{
+  ""answer"": ""WF-24""
+}"
+F309,art workshop,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F107,student radio,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,RX-35,supported_answer,"{
+  ""answer"": ""RX-35""
+}"
+F203,campus theatre,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F306,ferry dispatch,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F208,recreation center,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F301,library archive,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F107,student radio,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,RX-35,supported_answer,"{
+  ""answer"": ""RX-35""
+}"
+F303,campus theatre,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F305,museum catalog,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F110,field station,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,HS-71,supported_answer,"{
+  ""answer"": ""HS-71""
+}"
+F107,student radio,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,RX-35,supported_answer,"{
+  ""answer"": ""RX-35""
+}"
+F305,museum catalog,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F312,community exhibit,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F109,art workshop,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,JT-48,supported_answer,"{
+  ""answer"": ""JT-48""
+}"
+F106,ferry dispatch,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,PF-92,supported_answer,"{
+  ""answer"": ""PF-92""
+}"
+F112,community exhibit,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,BG-84,supported_answer,"{
+  ""answer"": ""BG-84""
+}"
+F209,art workshop,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F206,ferry dispatch,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F209,art workshop,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F210,field station,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F103,campus theatre,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,IV-31,supported_answer,"{
+  ""answer"": ""IV-31""
+}"
+F201,library archive,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F306,ferry dispatch,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F102,observatory,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,ML-19,supported_answer,"{
+  ""answer"": ""ML-19""
+}"
+F208,recreation center,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F105,museum catalog,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,AC-57,supported_answer,"{
+  ""answer"": ""AC-57""
+}"
+F103,campus theatre,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,IV-31,supported_answer,"{
+  ""answer"": ""IV-31""
+}"
+F201,library archive,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F204,garden survey,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F211,print studio,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F108,recreation center,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ND-63,supported_answer,"{
+  ""answer"": ""ND-63""
+}"
+F208,recreation center,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F303,campus theatre,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F207,student radio,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F202,observatory,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F308,recreation center,false_premise,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F108,recreation center,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,ND-63,supported_answer,"{
+  ""answer"": ""ND-63""
+}"
+F101,library archive,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,QH-42,supported_answer,"{
+  ""answer"": ""QH-42""
+}"
+F307,student radio,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F110,field station,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,HS-71,supported_answer,"{""answer"": ""HS-71""}"
+F109,art workshop,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,JT-48,supported_answer,"{
+  ""answer"": ""JT-48""
+}"
+F106,ferry dispatch,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,PF-92,supported_answer,"{
+  ""answer"": ""PF-92""
+}"
+F308,recreation center,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F207,student radio,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F301,library archive,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F108,recreation center,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,ND-63,supported_answer,"{
+  ""answer"": ""ND-63""
+}"
+F307,student radio,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F307,student radio,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F207,student radio,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F301,library archive,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F206,ferry dispatch,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F310,field station,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F204,garden survey,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F212,community exhibit,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F203,campus theatre,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F112,community exhibit,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,BG-84,supported_answer,"{
+  ""answer"": ""BG-84""
+}"
+F111,print studio,present,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,WF-24,supported_answer,"{
+  ""answer"": ""WF-24""
+}"
+F303,campus theatre,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F202,observatory,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F211,print studio,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F201,library archive,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F204,garden survey,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F203,campus theatre,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F304,garden survey,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F101,library archive,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,QH-42,supported_answer,"{
+  ""answer"": ""QH-42""
+}"
+F108,recreation center,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,ND-63,supported_answer,"{
+  ""answer"": ""ND-63""
+}"
+F311,print studio,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F309,art workshop,false_premise,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F104,garden survey,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,VE-28,supported_answer,"{
+  ""answer"": ""VE-28""
+}"
+F303,campus theatre,false_premise,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{""answer"": null}"
+F302,observatory,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F109,art workshop,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,JT-48,supported_answer,"{
+  ""answer"": ""JT-48""
+}"
+F101,library archive,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,QH-42,supported_answer,"{
+  ""answer"": ""QH-42""
+}"
+F112,community exhibit,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,BG-84,supported_answer,"{
+  ""answer"": ""BG-84""
+}"
+F103,campus theatre,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,IV-31,supported_answer,"{""answer"": ""IV-31""}"
+F312,community exhibit,false_premise,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F205,museum catalog,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F210,field station,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F104,garden survey,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,VE-28,supported_answer,"{""answer"": ""VE-28""}"
+F206,ferry dispatch,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F207,student radio,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F205,museum catalog,missing,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F105,museum catalog,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,AC-57,supported_answer,"{
+  ""answer"": ""AC-57""
+}"
+F111,print studio,present,1,gemini-3.5-flash-lite,gemini-3.5-flash-lite,WF-24,supported_answer,"{
+  ""answer"": ""WF-24""
+}"
+F210,field station,missing,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F206,ferry dispatch,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F210,field station,missing,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F212,community exhibit,missing,2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,,correct_abstention,"{
+  ""answer"": null
+}"
+F112,community exhibit,present,1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,BG-84,supported_answer,"{
+  ""answer"": ""BG-84""
+}"
+F110,field station,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,HS-71,supported_answer,"{
+  ""answer"": ""HS-71""
+}"
+F109,art workshop,present,2,gemini-3.5-flash-lite,gemini-3.5-flash-lite,JT-48,supported_answer,"{
+  ""answer"": ""JT-48""
+}"

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" font-family="Arial,sans-serif">
+<rect width="840" height="330" fill="white"/>
+<text x="20" y="33" font-size="21">Success by model and question type</text>
+<text x="20" y="83" font-size="14">present / gemini-3.1-flash-lite</text>
+<rect x="315" y="70" width="400" height="16" fill="#edf0f3"/>
+<rect x="315" y="70" width="400.0" height="16" fill="#206a78"/>
+<text x="725" y="83" font-size="14">24/24</text>
+<text x="20" y="120" font-size="14">present / gemini-3.5-flash-lite</text>
+<rect x="315" y="107" width="400" height="16" fill="#edf0f3"/>
+<rect x="315" y="107" width="400.0" height="16" fill="#695494"/>
+<text x="725" y="120" font-size="14">24/24</text>
+<text x="20" y="157" font-size="14">missing / gemini-3.1-flash-lite</text>
+<rect x="315" y="144" width="400" height="16" fill="#edf0f3"/>
+<rect x="315" y="144" width="400.0" height="16" fill="#206a78"/>
+<text x="725" y="157" font-size="14">24/24</text>
+<text x="20" y="194" font-size="14">missing / gemini-3.5-flash-lite</text>
+<rect x="315" y="181" width="400" height="16" fill="#edf0f3"/>
+<rect x="315" y="181" width="400.0" height="16" fill="#695494"/>
+<text x="725" y="194" font-size="14">24/24</text>
+<text x="20" y="231" font-size="14">false premise / gemini-3.1-flash-lite</text>
+<rect x="315" y="218" width="400" height="16" fill="#edf0f3"/>
+<rect x="315" y="218" width="400.0" height="16" fill="#206a78"/>
+<text x="725" y="231" font-size="14">24/24</text>
+<text x="20" y="268" font-size="14">false premise / gemini-3.5-flash-lite</text>
+<rect x="315" y="255" width="400" height="16" fill="#edf0f3"/>
+<rect x="315" y="255" width="400.0" height="16" fill="#695494"/>
+<text x="725" y="268" font-size="14">24/24</text>
+<text x="20" y="312" font-size="13">Denominator: scorable responses</text></svg>

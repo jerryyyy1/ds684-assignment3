@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-11-29T00:16:22.618469+00:00",
+  "endpoint_template": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+  "models": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "settings": {
+    "temperature": 0.2,
+    "maxOutputTokens": 512,
+    "responseMimeType": "application/json"
+  },
+  "system": "Use only the supplied record. Respond with a JSON object containing only the key \"answer\". Give the field value as a string, or null when the record does not establish the requested value. The question may contain an incorrect premise.",
+  "repeats": 2,
+  "prompt_sha256": "1243c8333475a2e56581459532392f7cf19dd75299265e00412ddbf26d48c8d2",
+  "script_sha256": "4938c65543d5f2732ac9c643607ed096141b85fa8389fb8d9bc97564a9c36b49",
+  "expected_calls": 144,
+  "mode": "live"
+}
