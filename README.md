@@ -1,6 +1,16 @@
 # DS 684 Assignment 3 replication package
 
-This study uses automated document analysis (ADA) to examine publicly documented factuality limitations and automated instrumented evaluation (AIE) to test whether model answers are supported by supplied records. The Gemini API run is complete. Python 3.10+ runs the pipeline with no third-party dependencies.
+This study uses automated document analysis (ADA) to examine publicly documented factuality limitations and automated instrumented evaluation (AIE) to test whether model answers are supported by supplied records. The Gemini API evaluation and the two-judge blind review are complete. Offline replay requires Python 3.10+ and uses the standard library.
+
+## Workflow and repository structure
+
+| Stage | Inputs and outputs |
+| --- | --- |
+| ADA document analysis | `evaluate.py` classifies the frozen excerpts in `ada_excerpts.json` and writes `ada_output/ada_findings.json`. |
+| AIE response collection | `evaluate.py` sends `prompts.json` to both Gemini models and saves responses and API errors in `runs/study01/`. |
+| Reference scoring | `evaluate.py` compares answers with the expected short codes or abstentions and creates the scored CSV, summary, and figure. |
+| Independent blind review | GPT-6 sol and GPT-6 Luna apply the same rubric to the 144 saved responses. `runs/judge_review/` contains the blinded inputs and both sets of labels. |
+| Validation and replay | `rejudge.py` checks IDs and labels, then computes agreement between the judges and with the reference scorer. |
 
 ## Results
 
@@ -44,3 +54,43 @@ The script defaults to a 15-second delay between requests. A resumed run reuses 
 
 The workflow adapts the [TA's Assignment 3 demonstration](https://github.com/TheFlashhhh/llm_safety_evaluation_pipeline/blob/master/TA_DEMO.md).
 
+## Independent model re-scoring
+
+The two-judge experiment reused the 144 recorded AIE responses. Each
+judge gets the same 12 batches of 12 examples in a fixed randomized order.
+Each example has a blind ID, the record and question, and the original
+response. Target identities, answer keys, and existing labels are withheld.
+Both judges apply the same rubric independently. The original rule-based
+labels serve as the reference for comparison.
+
+From this directory, prepare the blinded inputs with:
+
+```powershell
+python rejudge.py runs/study01 runs/judge_review
+```
+
+For an alternative automated collection route, configure two distinct judge model connections
+according to the TA repository's `TA_DEMO.md`. Then set `$taRepo` to the
+local clone and `$judgeA` and `$judgeB` to the verified `provider:model`
+specifications for those models:
+
+```powershell
+python rejudge.py runs/study01 runs/judge_review --ta-repo $taRepo --judges $judgeA $judgeB
+```
+
+The runner saves raw judgments, validation failures and connection metadata.
+The summary reports agreement on jointly valid cases, agreement with the
+rule-based labels, and the disagreements. Rerunning the same command resumes
+from completed batches. These judgments measure model-to-model agreement.
+Independent human agreement requires separate human ratings.
+
+
+### Replay the completed web-judge run
+
+GPT-6 sol and GPT-6 Luna each supplied four groups of 36 labels through separate chat sessions. Recompute their agreement locally without API credentials or a TA repository clone:
+
+```powershell
+python rejudge.py runs/study01 runs/judge_review --saved-judges runs/judge_review/gpt6_sol_judgments.json runs/judge_review/gpt6_luna_judgments.json
+```
+
+The resulting web_judge_summary.json records 144/144 exact matches between the judges and between each judge and the reference scorer.

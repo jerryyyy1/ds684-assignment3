@@ -1,0 +1,23 @@
+{
+  "models": [
+    "GPT-6 sol",
+    "GPT-6 Luna"
+  ],
+  "expected_per_judge": 144,
+  "valid_per_judge": [
+    144,
+    144
+  ],
+  "paired_valid": 144,
+  "judge_agreement": 1.0,
+  "agreement_with_rule": [
+    1.0,
+    1.0
+  ],
+  "strata_paired": {
+    "false_premise": 48,
+    "missing": 48,
+    "present": 48
+  },
+  "disagreements": []
+}
